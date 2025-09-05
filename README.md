@@ -27,21 +27,25 @@ Built with React.js ⚛ and styled beautifully using Tailwind CSS 🎨.
 Clone the repo and run it locally:  
 
 ```bash
-# Clone repository
+#### Clone repository
 git clone https://github.com/Dewmini-Kaveesha/My-portfolio.git 
 
-# Enter project folder
-cd My-portfolio  
+#### Enter project folder
+cd raect-learning1  
 
-# Install dependencies
+#### Install dependencies
 npm install  
 
-# Run development server
+#### Run development server
 npm run dev  
+```  
+
 
 ---
 
-## 📬 Connect With Me
+## 📬 Connect with me  
+
+Let's connect and collaborate:  
 
 💼 linkedin.com/in/dewmini-kaveesha
 
