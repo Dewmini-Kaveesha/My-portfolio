@@ -1,8 +1,8 @@
 # ✨ My Portfolio Website  
 
 Welcome to my personal portfolio! 🚀  
-This is where I showcase my *skills, projects, and journey as a developer*.  
-Built with *React.js* ⚛ and styled beautifully using *Tailwind CSS* 🎨.  
+This is where I showcase my skills, projects, and journey as a developer.  
+Built with React.js ⚛ and styled beautifully using Tailwind CSS 🎨.  
 
 ---
 
@@ -37,13 +37,14 @@ cd My-portfolio
 npm install  
 
 # Run development server
-npm run dev   # or npm start
+npm run dev  
 
-📬 Connect With Me
+---
+
+## 📬 Connect With Me
 
 💼 linkedin.com/in/dewmini-kaveesha
 
-🐙 github.com/Dewmini-Kaveesha
+🐙 GitHub.com/Dewmini-Kaveesha
 
 📧 Email: dewminikaveeshaa@gmail.com
-
