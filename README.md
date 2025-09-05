@@ -41,10 +41,9 @@ npm run dev   # or npm start
 
 📬 Connect With Me
 
-# Portfolio Website
-
 💼 linkedin.com/in/dewmini-kaveesha
 
-🐙 github.com/Dewmini-Kaveesha 
+🐙 github.com/Dewmini-Kaveesha
 
 📧 Email: dewminikaveeshaa@gmail.com
+
